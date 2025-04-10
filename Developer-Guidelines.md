@@ -73,3 +73,71 @@ The keywords “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL N
 ### Meeting Reports
 
 Required content compare to the section “Meetings” from above and compare to “Meeting Report” Template.
+
+## Sprint
+
+### Main properties of our sprints
+
+- Is split into phases:
+ - Planning
+ - Execution & Review
+ - Retrospective
+- Follow the closed window rule
+
+### Sprint phases
+
+#### Planning
+
+##### Backlog Refinement
+
+- **Responsibility**: Product Owner
+- **Method**: Individual work or collaborative meeting
+- **Description**: The Product Owner reviews and refines the Product Backlog to ensure that the items are well-defined and prioritized according to business value and dependencies.
+
+##### Sprint Planning Meeting
+
+- **Responsibility**: Scrum Team
+- **Method**: Collaborative meeting, Planning Poker
+- **Description**: The entire team collaborates to estimate and select the highest-priority items from the Product Backlog to move to the Sprint Backlog. The team discusses the work required to complete each item.
+
+#### Execution
+
+##### Daily Meeting (according to calendar)
+
+- See above
+
+##### Code Review
+
+- **Responsibility**: Developer
+- **Method**: Code conventions & how to review guidelines
+- **Description**: Following the listed methods, each developer should look for open review before beginning new development tasks in order to keep the product progressing.
+
+##### Implementation
+
+##### Documentation
+
+- **Responsibility**: Developer
+- **Method**: See above
+- **Description**: After implementing or refactoring features, the developer must write corresponding documentations following the listed methods.
+
+##### Testing
+
+- **Responsibility**: Developer
+- **Method**: Code conventions & how to test guidelines
+- **Description**: After implementing or refactoring features, the developer must write corresponding tests following the listed methods.
+
+#### Review
+
+##### Review Meeting
+
+- **Responsibility**: Development Team, Scrum Master, Product Owner, Customer
+- **Method**: Collaborative demo and feedback meeting
+- **Description**: At the end of the sprint, the Scrum Team presents the completed work to stakeholders. This includes a demo of the working software, discussion of what was accomplished, and gathering feedback that could influence future sprints.
+
+#### Retrospective
+
+##### Retrospective Meeting
+
+- **Responsibility**: Development Team, Scrum Master
+- **Method**: Collaborative meeting
+- **Description**: The Scrum Team reflects on the sprint to discuss what went well, what didn’t, and how processes can be improved in the next sprint. The team agrees on actionable steps for improvement and incorporates these into their workflow.
