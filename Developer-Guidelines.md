@@ -141,3 +141,42 @@ Required content compare to the section “Meetings” from above and compare to
 - **Responsibility**: Development Team, Scrum Master
 - **Method**: Collaborative meeting
 - **Description**: The Scrum Team reflects on the sprint to discuss what went well, what didn’t, and how processes can be improved in the next sprint. The team agrees on actionable steps for improvement and incorporates these into their workflow.
+
+## Guidelines
+
+### Closed window rule
+
+The Closed Window Rule in agile software development refers to the principle that once a sprint or iteration begins, the scope of work (or the “window”) for that sprint is closed and cannot be altered. This means that no new features, changes, or tasks should be introduced during the sprint. The focus is on completing the agreed-upon work within the sprint, maintaining stability and predictability. Any new requests or changes are deferred to be considered for the next sprint, helping the team stay focused and avoid scope creep.
+
+Regarding bugs: If a bug is so severe that it breaks certain parts of the production instance, the development team may decide to introduce it to the scope of the current sprint. It is important to reconsider the shift in workforce available and take appropriate action, not breaking the current sprint.
+
+### How to Issue Estimation (Weight)
+
+Traditionally, software development teams used to estimate issues/stories in a time related format like hours, days, or even weeks. However, many agile working teams have transitioned to using so-called "issue/story points". They not only take into account the time needed to accomplish the issue/task, but also incorporate the work complexity and risk or uncertainty. It's a rather subjective measure that can adapt over time, helping the team to understand how much they can achieve in a given period of time.
+
+It is important to not misuse the issue/story points for judging people or their work, assigning detailed timelines and resources, or even mistake them as a measure of productivity.
+
+In order to provide a framework for issue/story estimation we will be using planning poker with an adapted Fibonacci sequence (0, 0.5, 1, 2, 3, 5, 8, 13, 20).
+
+### How to Development
+
+- Review first, development second
+- If there is an issue/story in development with open subtasks, do them prior to a new issue/story.
+- Pick new issues/stories to work on by priority.
+- Bugs have the highest priority.
+- Respect the code conventions.
+- Assign yourself to the issue/story you are working on.
+- If the story you are working on has subtask: Create a branch for this story and then merge each subtask branch onto this branch.
+
+### How to Review
+
+- Are all requirements fulfilled?
+- Is the code/feature tested?
+- Are all pipelines running?
+- Do not do code changes (even smaller ones) by yourself. The code owner should do them. Mark them in the merge request accordingly.
+- Comments and requests for change regarding the code conventions are done within the merge request.
+- Comments and questions about the requirements are done within the issue/story.
+
+### How to Time Tracking
+
+Not defined yet!
