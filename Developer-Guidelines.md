@@ -4,7 +4,7 @@
 
 | Member | 1\. Role | Area of ​​responsibility | 2\. Role | Area of ​​responsibility |
 |--------|----------|--------------------------|----------|--------------------------|
-| @araschke| Stakeholder| Requirements | \- | \- |
+| @araschke | Stakeholder| Requirements | \- | \- |
 | @dsiev| Developer | Platform | \- | \- |
 | @JKortmann | Scrum Master | Facilitates the Scrum process, sprint planning and ensuring the team follows Agile principles. | Developer | Cryptographic infrastructure |
 | @shoffma| Developer | Cryptographic infrastructure | \- | \- |
@@ -16,6 +16,8 @@
 - If you cannot attend the meeting, you need to cancel the calendar entry.
 - Responsibility for organizing, providing the links for meetings lies with @tfw84, unless otherwise agreed.
 - Every Meeting needs a report. The reports should be written quickly on the same day so that the tasks and findings are documented for everyone.
+
+TODO: Where to store meeting reports?
 
 ### Dev Meetings
 
@@ -48,4 +50,26 @@
 
 Textual communication with stakeholders and devs via Mattermost.
 
+## Documentation
 
+All documentation required for the internal use: meeting reports, definition of our workflow, ... takes place in this GitHub Wiki.
+All documentation that is important for the users belongs in the sphinx documentation.
+
+### Requirements
+
+| MUST | SHOULD | MAY |
+|------|--------|-----|
+| MUST (NOT) = SHALL (NOT) = REQUIRED | SHOULD (NOT) = RECOMMENDED | MAY = OPTIONAL |
+| All REQ level `MUST` **must** be fulfilled for a positive stakeholder acceptance test. | All REQ level `SHOULD` **need not** be fulfilled for a positive stakeholder acceptance test. | All REQ level `MAY` **need not** be fulfilled for a positive stakeholder acceptance test. |
+
+The keywords “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED” “MAY” and “OPTIONAL” in this project are to be interpreted as described in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
+
+#### Workflow
+
+1. Requirements are created and defined by @araschke. (issue type = "Req”, status to “REQ: Draft” and the REQ level to MUST, SHOULD or MAY)
+2. All new requirements will be discussed and changed in the next Stakeholder meeting. If the requirement is approved by the developers, the status is set to “REQ: Approved”.
+3. If a requirement is fulfilled, the status is set to “REQ: Finished”.
+
+### Meeting Reports
+
+Required content compare to the section “Meetings” from above and compare to “Meeting Report” Template.
