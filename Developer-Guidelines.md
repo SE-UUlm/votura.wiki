@@ -180,3 +180,83 @@ In order to provide a framework for issue/story estimation we will be using plan
 ### How to Time Tracking
 
 Not defined yet!
+
+# Code Management
+
+## Branching
+
+- `main` branch
+  - The `main` branch is protected. It is not permitted to push to the `main` branch; this can only be done via a merge request.
+  - It is only allowed to merge from the `develop` branch into the `main` branch, not from any other branch.
+  - The software versions are marked with tags on the `main` branch.
+- `develop` branch
+  - The `develop` branch is protected. It is not allowed to push to the `develop` branch; this can only happen via a merge request.
+  - It is only allowed to merge from a `feature/*` branch into the `develop` branch, not from any other branch.
+- `feature/*` branch
+  - The `feature/*` branch is always created from an issue. 
+  - The `feature/*` branch is named as follows: `feature/<Issue ID>-<Issue title>`
+  - Alternative names are `fix/*` or `docs/*`.
+
+Regex: `main$|develop$|(feature|fix|doc)\/\d+(-\w+)+$`
+
+## Commit messages
+
+Every commit message has to follow the following pattern:
+
+Regex: `((feat|fix|debug|test|doc) #\d+: .{5,})|(MR #\d+: #\d+ .{5,})|Merge branch .*|Merge remote-tracking branch .*`
+```
+<type> #<Issue ID>: <description>
+
+[optional body]
+
+[optional footer(s)]
+```
+
+See also [www.conventionalcommits.org](https://www.conventionalcommits.org/en/v1.0.0/#specification).
+
+Example commit message with multi-paragraph body:
+```
+fix #42: prevent racing of requests
+
+Introduce a request id and a reference to latest request. Dismiss
+incoming responses other than from latest request.
+
+Remove timeouts which were used to mitigate the racing issue but are
+obsolete now.
+```
+
+## Code Owner
+
+Today no code owners are defined.
+
+## Merge requests
+
+- Discussions about the evaluation of the software technical implementation are held on the pull request. Discussions on the actual problem or the requirements are held on the issue.
+- As long as a pull request is being worked on, it must be marked with as a Draft.
+- When an issue has been implemented and tested, move the issue and the pull request from "Under Development" to "To Review".
+- If I want to review the pull request, I move the issue and the pull request from "To Review" to "In Review". At the same time, I add myself as a Reviewer to the pull request.
+- If the pullrequest is approved and merged, I move the pull request and issue from "In Review" to "Finished" and close the issue.
+- The title of the pull request should look like: `#<issue-id> Meaningful Title`
+- A pull request from the `feature/*` branch into the `develop` branch requires 1 person (authors/committers can not approve) to check and confirm the changes. If a dedicated person is requested as a reviewer, the acquired reviewer needs to approve the changes before merging (Attention: not enforced by GitHub).
+- A merge request from the `develop` branch into the `main` branch requires 3 people (authors/committers can not approve) to check and confirm the changes.
+- Every developer is required to check pull requests, regardless of whether they are requested to check them or not.
+- A pull request can only be merged after a successful pipeline.
+- A pull request can only be merged if the test coverage is above 80%. (Not active yet)
+- A merge request can only be merged if the static code analysis passes. (Not active yet)
+- Squash commits is disabled (to keep git blame if a different person merges the request)
+- The last required approvel merges the MR.
+
+## Coding conventions
+
+(not defined yet)
+
+### Testing
+
+Quality is the responsibility of the team and not of individuals. 
+This means that everyone is also responsible for testing their own code. 
+
+## Tags
+
+### Releases
+
+> Will be defined later. 
