@@ -1,8 +1,6 @@
-# x
+# Team Management
 
-## Team Management
-
-### Roles
+## Roles
 
 | Member | 1\. Role | Area of ​​responsibility | 2\. Role | Area of ​​responsibility |
 |--------|----------|--------------------------|----------|--------------------------|
