@@ -177,9 +177,13 @@ In order to provide a framework for issue/story estimation we will be using plan
 - Comments and requests for change regarding the code conventions are done within the merge request.
 - Comments and questions about the requirements are done within the issue/story.
 
-### How to Time Tracking
+### Time Tracking
 
-Not defined yet!
+For the time tracking, we are using TOGGL. For every entry:
+
+- **Description:** Enter a short description of what you have done. If you already have a similar entry, use the same description. Meetings start with `M:`.
+- **Project:** Link to the votura project.
+- **Tag:** Link the issue `#<issue-id>`, `Meeting` or `Administrativ`.
 
 # Code Management
 
