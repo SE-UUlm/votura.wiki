@@ -244,7 +244,7 @@ Today no code owners are defined.
 - A pull request can only be merged if the test coverage is above 80%. (Not active yet)
 - A merge request can only be merged if the static code analysis passes. (Not active yet)
 - Squash commits is disabled (to keep git blame if a different person merges the request)
-- The last required approvel merges the MR.
+- The last required approval merges the MR.
 
 ## Coding conventions
 
