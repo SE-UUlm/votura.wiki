@@ -179,7 +179,7 @@ In order to provide a framework for issue/story estimation we will be using plan
 
 ### Time Tracking
 
-For the time tracking, we are using TOGGL. For every entry:
+For the time tracking, we are using [TOGGL](https://track.toggl.com/timer). For every entry:
 
 - **Description:** Enter a short description of what you have done. If you already have a similar entry, use the same description. Meetings start with `M:`.
 - **Project:** Link to the votura project.
