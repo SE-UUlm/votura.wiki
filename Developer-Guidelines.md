@@ -185,6 +185,8 @@ For the time tracking, we are using [TOGGL](https://track.toggl.com/timer). For 
 - **Project:** Link to the votura project.
 - **Tag:** Link the issue `#<issue-id>`, `Meeting` or `Administrativ`.
 
+No time tracking on a pull request, only on an issue.
+
 # Code Management
 
 ## Branching
